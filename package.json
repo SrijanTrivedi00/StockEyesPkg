@@ -1,0 +1,36 @@
+{
+  "name": "@srijantrivedi/ts-math-utils",
+
+  "version": "1.0.0",
+
+  "description": "Simple TypeScript math utilities",
+
+  "main": "dist/index.js",
+
+  "types": "dist/index.d.ts",
+
+  "files": [
+    "dist"
+  ],
+
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+
+  "keywords": [
+    "typescript",
+    "math",
+    "utility"
+  ],
+
+  "author": "Your Name",
+
+  "license": "MIT",
+
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
