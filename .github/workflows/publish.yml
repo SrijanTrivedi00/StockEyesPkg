@@ -17,6 +17,9 @@ jobs:
   publish:
     runs-on: ubuntu-latest
 
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
     permissions:
       contents: write
       packages: write
@@ -47,8 +50,13 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Push version changes
+      - name: Commit and push version changes
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
+
+          git add package.json package-lock.json
+          git commit -m "chore: bump version"
+
           git push
+          git push --tags
