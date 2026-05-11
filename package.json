@@ -1,6 +1,6 @@
 {
   "name": "@srijantrivedi/ts-math-utils",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "description": "Simple TypeScript math utilities",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
